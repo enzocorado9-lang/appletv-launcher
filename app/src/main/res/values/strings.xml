@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TV Launcher</string>
+    <string name="dock_title">Favoritos</string>
+    <string name="all_apps">Todos os aplicativos</string>
+    <string name="net_wifi">Wi-Fi</string>
+    <string name="net_ethernet">Ethernet</string>
+    <string name="net_connected">Conectado</string>
+    <string name="net_offline">Sem conexão</string>
+    <string name="launch_error">Não foi possível abrir o aplicativo</string>
+    <string name="wallpaper_no_picker">Nenhum seletor de imagens encontrado neste aparelho</string>
+    <string name="wallpaper_reset">Papel de parede removido</string>
+    <string name="wallpaper_error">Erro ao carregar a imagem</string>
+</resources>
